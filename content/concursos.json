@@ -1,0 +1,295 @@
+[
+  {
+    "id": "gm-vr",
+    "nome": "Guarda Municipal de Volta Redonda",
+    "sigla": "GMVR",
+    "orgao": "Prefeitura de Volta Redonda: Secretaria da Guarda Municipal (SGM)",
+    "cor": "#1d4ed8",
+    "situacao": "Sem edital novo aberto. O último concurso (Edital 003/2018, banca FEVRE) segue vivo: convocações e reclassificações por decisão judicial foram publicadas até 15/07/2026.",
+    "fonte_oficial": "https://www.fevre.com.br/fevre/mod/concursopublico/mod/concurso/?id=146",
+    "ultimo_edital": {
+      "numero": "Edital nº 003/2018 (SGM)",
+      "banca": "FEVRE (Fundação Educacional de Volta Redonda)",
+      "prova": "13/01/2019",
+      "vagas": "10 imediatas (7 ampla concorrência, 2 negros, 1 PcD) + cadastro de reserva",
+      "remuneracao": "R$ 954,00 de vencimento-base (2018) + gratificação social, auxílio-alimentação, gratificação de risco de vida e demais gratificações",
+      "jornada": "12h x 36h (ou expediente diurno / revezamento conforme necessidade)",
+      "requisitos": [
+        "Ensino médio completo",
+        "CNH em qualquer categoria (na investidura)",
+        "Idade entre 18 e 40 anos na investidura",
+        "Quitação eleitoral e militar",
+        "Aprovação na investigação social"
+      ],
+      "taxa": "R$ 70,00",
+      "etapas": [
+        "Prova objetiva (eliminatória e classificatória): 50 questões, 20 de Língua Portuguesa e 30 de Legislação, 3 horas de duração; mínimo de 50% do total",
+        "Teste de Aptidão Física (eliminatório): até 200 convocados",
+        "Avaliação psicológica (eliminatória): até 150 convocados",
+        "Investigação social (eliminatória), feita pela própria Guarda"
+      ],
+      "taf": [
+        "Polichinelo: 50 (homens) / 40 (mulheres) em 60 s",
+        "Apoio de frente (flexão): 10 em 60 s",
+        "Corrida de 50 m em até 10 s",
+        "Abdominal remador: 25 em 60 s",
+        "Corrida de 12 minutos: 2.100 m"
+      ],
+      "conteudo": [
+        "Língua Portuguesa: interpretação de texto, fonologia, morfologia, sintaxe",
+        "CTB (Lei 9.503/97): arts. 1º a 19, 80 a 117, 120 a 139, 140 a 160, 161 a 255, 256 a 290, 291 a 312-A",
+        "Código Penal: arts. 1º a 52, 121 a 180, 209 a 234, 296 a 311, 312 a 327, 328 a 337-A",
+        "Regulamento da Guarda Municipal de Volta Redonda (Decreto Municipal 1.721/85 e anexos)",
+        "Constituição Federal: arts. 1º a 19, 37 a 41 e 144",
+        "ECA (Lei 8.069/90): arts. 1º a 32, 53 a 59, 81 a 89, 95 a 140, 171 a 190, 228 a 244-B",
+        "Lei Municipal 1.931/1984 (Estatuto dos Funcionários Públicos de Volta Redonda)",
+        "Lei 13.022/2014 (Estatuto Geral das Guardas Municipais)",
+        "Noções de Direito Administrativo",
+        "Abuso de autoridade (o edital citava a Lei 4.898/65, hoje revogada pela Lei 13.869/2019)",
+        "Lei 9.455/97 (Tortura), Lei 11.340/06 (Maria da Penha), Súmula Vinculante 11 (algemas), Lei 11.343/06 (Drogas)"
+      ],
+      "documentos": [
+        {
+          "titulo": "Edital 003/2018 (PDF)",
+          "url": "https://www.fevre.com.br/fevre/mod/concursopublico/mod/restrito/concurso/concursos/edital_file.php?id=146"
+        },
+        {
+          "titulo": "Regulamento da GMVR: Decreto 1.721 (PDF digitalizado)",
+          "url": "https://www.fevre.com.br/fevre/mod/concursopublico/mod/restrito/publicacao/arquivos/arquivo.php?id=16319"
+        },
+        {
+          "titulo": "Gabarito da prova objetiva de 2019",
+          "url": "https://www.fevre.com.br/fevre/mod/concursopublico/mod/restrito/publicacao/arquivos/arquivo.php?id=16459"
+        },
+        {
+          "titulo": "Prova de 2008 (PCI Concursos, exige login)",
+          "url": "https://www.pciconcursos.com.br/provas/download/guarda-municipal-prefeitura-volta-redonda-rj-fevre-2008"
+        }
+      ]
+    },
+    "materias": [
+      "portugues",
+      "ctb",
+      "penal",
+      "constitucional",
+      "eca",
+      "guardas-municipais",
+      "legislacao-especial",
+      "administrativo"
+    ],
+    "simulado": {
+      "duracao_min": 180,
+      "composicao": [
+        {
+          "materia": "portugues",
+          "qtd": 20
+        },
+        {
+          "materia": "ctb",
+          "qtd": 5
+        },
+        {
+          "materia": "penal",
+          "qtd": 5
+        },
+        {
+          "materia": "guardas-municipais",
+          "qtd": 5
+        },
+        {
+          "materia": "legislacao-especial",
+          "qtd": 5
+        },
+        {
+          "materia": "constitucional",
+          "qtd": 4
+        },
+        {
+          "materia": "eca",
+          "qtd": 4
+        },
+        {
+          "materia": "administrativo",
+          "qtd": 2
+        }
+      ],
+      "nota_minima": 0.5
+    }
+  },
+  {
+    "id": "pmerj",
+    "nome": "Polícia Militar do RJ (Soldado)",
+    "sigla": "PMERJ",
+    "orgao": "Polícia Militar do Estado do Rio de Janeiro (em Volta Redonda: 28º BPM)",
+    "cor": "#15803d",
+    "situacao": "Soldado: cerca de 2.000 vagas anunciadas, mas a autorização do governo ainda estava pendente em nov/2026. Oficial (CFO): Cesgranrio contratada em out/2026 para 100 vagas, com edital iminente. O app avisa quando sair.",
+    "fonte_oficial": "https://conhecimento.fgv.br/concursos",
+    "aviso": "Dados do último concurso tirados de portais especializados (Nova Concursos, Direção, Estratégia). Confira sempre no edital oficial.",
+    "ultimo_edital": {
+      "numero": "Concurso 2023/2024 (Soldado)",
+      "banca": "FGV (o certame começou com o IBADE, foi cancelado e refeito pela FGV)",
+      "vagas": "2.000 imediatas; a PM acabou chamando 4.000",
+      "remuneracao": "R$ 5.233,88 após a formação (R$ 2.956,41 durante o curso)",
+      "requisitos": [
+        "Ensino médio",
+        "18 a 32 anos (limite da Lei 9.546/2022 suspenso liminarmente pelo TJ-RJ)",
+        "CNH (não vale só a categoria A)",
+        "Sem antecedentes criminais"
+      ],
+      "etapas": [
+        "Prova objetiva: 50 questões de 5 alternativas (10 por bloco)",
+        "Redação dissertativa: 25 a 30 linhas, 100 pontos, mínimo 50",
+        "Exame antropométrico",
+        "Teste de aptidão física",
+        "Exame psicológico",
+        "Exame de saúde",
+        "Exame social e toxicológico",
+        "Avaliação documental"
+      ],
+      "taf": [
+        "Homens: 36 abdominais em 60 s; 3 barras; 2.400 m em até 12 min",
+        "Mulheres: 26 abdominais em 60 s; 8 s de isometria na barra; 2.400 m em até 14 min"
+      ],
+      "conteudo": [
+        "Língua Portuguesa (10)",
+        "Matemática Básica (10)",
+        "Noções de Direitos Humanos (10): DUDH, CF art. 5º, tratados, Pacto de San José, PIDCP, Leis 13.445/17, 12.847/13, 9.455/97, 13.060/14, Estatuto de Roma",
+        "Noções de Direito Administrativo e Legislação aplicada à PMERJ (10): CF arts. 42, 144, 125 §§4º e 5º; Constituição do RJ arts. 91 a 93; DL 667/69; Lei 443/81 (Estatuto dos PMs); Lei 9.537/21",
+        "Noções de Direito Penal e Processual Penal (10)"
+      ],
+      "documentos": []
+    },
+    "materias": [
+      "portugues",
+      "matematica",
+      "direitos-humanos",
+      "administrativo",
+      "legislacao-pmerj",
+      "penal",
+      "processo-penal",
+      "legislacao-especial",
+      "redacao"
+    ],
+    "simulado": {
+      "duracao_min": 240,
+      "composicao": [
+        {
+          "materia": "portugues",
+          "qtd": 10
+        },
+        {
+          "materia": "matematica",
+          "qtd": 10
+        },
+        {
+          "materia": "direitos-humanos",
+          "qtd": 10
+        },
+        {
+          "materia": "administrativo",
+          "qtd": 5
+        },
+        {
+          "materia": "legislacao-pmerj",
+          "qtd": 5
+        },
+        {
+          "materia": "penal",
+          "qtd": 5
+        },
+        {
+          "materia": "processo-penal",
+          "qtd": 5
+        }
+      ],
+      "nota_minima": 0.6
+    }
+  },
+  {
+    "id": "pcerj",
+    "nome": "Polícia Civil do RJ",
+    "sigla": "PCERJ",
+    "orgao": "Polícia Civil do Estado do Rio de Janeiro (em Volta Redonda: 93ª DP)",
+    "cor": "#7c2d12",
+    "situacao": "FGV contratada em out/2026 para Perito Legista, Perito Criminal e Piloto (329 vagas, nível superior), com edital iminente. Delegado: Cesgranrio. A lei de reestruturação de 2025 junta Inspetor, Oficial de Cartório e Investigador no cargo de Oficial de Polícia Civil.",
+    "fonte_oficial": "https://www.policiacivil.rj.gov.br/",
+    "aviso": "Informações de portais especializados com números divergentes entre si. Use o edital oficial como referência final.",
+    "ultimo_edital": {
+      "numero": "Concurso 2021/2022 (Inspetor e outros cargos)",
+      "banca": "FGV",
+      "vagas": "Inspetor: 2.188 vagas (números variam entre as fontes)",
+      "remuneracao": "Inspetor: cerca de R$ 6.380,29 (2021)",
+      "requisitos": [
+        "Nível superior (Inspetor)",
+        "CNH"
+      ],
+      "etapas": [
+        "Prova objetiva: 100 questões (Inspetor: 30 de Português, 60 de conhecimentos específicos, 10 de Informática); mínimo de 50%",
+        "TAF: flexão, abdominal, corrida de 100 m e de 12 minutos",
+        "Exame psicotécnico e exame médico",
+        "Curso de Formação Profissional e investigação social"
+      ],
+      "taf": [
+        "Homens: 25 flexões em 1 min; 25 abdominais; 100 m em 20 s; 2.000 m em 12 min",
+        "Mulheres: 15 flexões; 20 abdominais; 100 m em 22 s; 1.600 m em 12 min"
+      ],
+      "conteudo": [
+        "Língua Portuguesa",
+        "Direito Penal e legislação penal especial",
+        "Direito Processual Penal",
+        "Direito Constitucional e Administrativo",
+        "Direitos Humanos",
+        "Noções de Informática"
+      ],
+      "documentos": []
+    },
+    "materias": [
+      "portugues",
+      "penal",
+      "processo-penal",
+      "legislacao-especial",
+      "constitucional",
+      "administrativo",
+      "direitos-humanos",
+      "informatica"
+    ],
+    "simulado": {
+      "duracao_min": 300,
+      "composicao": [
+        {
+          "materia": "portugues",
+          "qtd": 30
+        },
+        {
+          "materia": "penal",
+          "qtd": 15
+        },
+        {
+          "materia": "processo-penal",
+          "qtd": 15
+        },
+        {
+          "materia": "legislacao-especial",
+          "qtd": 10
+        },
+        {
+          "materia": "constitucional",
+          "qtd": 10
+        },
+        {
+          "materia": "administrativo",
+          "qtd": 5
+        },
+        {
+          "materia": "direitos-humanos",
+          "qtd": 5
+        },
+        {
+          "materia": "informatica",
+          "qtd": 10
+        }
+      ],
+      "nota_minima": 0.5
+    }
+  }
+]

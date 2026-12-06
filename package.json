@@ -1,0 +1,26 @@
+{
+  "name": "aprova-vr",
+  "version": "0.1.0",
+  "description": "Concursos de polícia e Guarda Municipal de Volta Redonda: monitoramento de editais + plataforma de estudo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "crawl": "node --disable-warning=ExperimentalWarning scripts/crawl-once.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "rebalancear-gabaritos": "node scripts/rebalancear-gabaritos.js",
+    "site": "node --disable-warning=ExperimentalWarning scripts/gerar-site.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "cheerio": "^1.2.0",
+    "express": "^5.3.0",
+    "marked": "^18.4.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

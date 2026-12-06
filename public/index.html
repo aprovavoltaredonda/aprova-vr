@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprova VR: Polícia e Guarda Municipal</title>
+  <meta name="description" content="Concursos de polícia e Guarda Municipal de Volta Redonda: novidades, resumos de editais e plataforma de estudo com questões.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 7.5 5.1 13.4 12 15 6.9-1.6 12-7.5 12-15V7z' fill='%231e3a8a'/%3E%3Cpath d='m11 16 3.5 3.5L21 13' stroke='%23fbbf24' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#/">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v8c0 7.5 5.1 13.4 12 15 6.9-1.6 12-7.5 12-15V7z" fill="currentColor"/><path d="m11 16 3.5 3.5L21 13" stroke="#fbbf24" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><strong>Aprova VR</strong><small>Polícia e Guarda Municipal · Volta Redonda</small></span>
+    </a>
+    <label class="foco">Meu foco
+      <select id="foco"></select>
+    </label>
+  </header>
+  <nav class="menu" id="menu">
+    <a href="#/" data-rota="">Painel</a>
+    <a href="#/concursos" data-rota="concursos">Concursos</a>
+    <a href="#/novidades" data-rota="novidades">Novidades <span class="badge" id="badge-novidades" hidden></span></a>
+    <a href="#/estudar" data-rota="estudar">Estudar</a>
+    <a href="#/exercicios" data-rota="exercicios">Exercícios</a>
+    <a href="#/simulados" data-rota="simulados">Simulados</a>
+    <a href="#/desempenho" data-rota="desempenho">Desempenho</a>
+    <a href="#/admin" data-rota="admin" class="discreto">Admin</a>
+  </nav>
+  <main id="app" tabindex="-1"><p class="carregando">Carregando…</p></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/vendor/marked.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

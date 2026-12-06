@@ -1,0 +1,71 @@
+# Busca novidades de concursos a cada 3 horas e publica o site (GitHub Pages). Tudo no plano grátis do GitHub.
+# Para buscar na hora: aba Actions > "Buscar novidades e publicar o site" > Run workflow.
+name: Buscar novidades e publicar o site
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --omit=dev
+
+      # O banco (o que já foi visto em cada fonte) passa de uma rodada para a outra pelo cache do Actions.
+      - name: Restaurar o banco da rodada anterior
+        uses: actions/cache/restore@v4
+        with:
+          path: data
+          key: estado-${{ github.run_id }}
+          restore-keys: estado-
+
+      - name: Buscar novidades e gerar o site
+        run: npm run site -- --crawl
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+      - name: Guardar o banco para a próxima rodada
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: estado-${{ github.run_id }}
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      # O GitHub pausa agendamentos de repositórios sem atividade por 60 dias; isto evita a pausa sem criar commits.
+      - name: Manter o agendamento ativo
+        if: github.event_name == 'schedule'
+        uses: gautamkrishnar/keepalive-workflow@v2

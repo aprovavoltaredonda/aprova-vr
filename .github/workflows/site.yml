@@ -10,10 +10,9 @@ on:
     branches: [main]
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
-  actions: write
 
 concurrency:
   group: site
@@ -65,7 +64,17 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
 
-      # O GitHub pausa agendamentos de repositórios sem atividade por 60 dias; isto evita a pausa sem criar commits.
+      # O GitHub pausa agendamentos de repositórios sem atividade por 60 dias. Se o último commit tiver mais de 45 dias,
+      # cria um commit vazio para manter a busca automática ligada.
       - name: Manter o agendamento ativo
         if: github.event_name == 'schedule'
-        uses: gautamkrishnar/keepalive-workflow@v2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ultimo=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - ultimo )) -gt $(( 45 * 86400 )) ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "Manter a busca automática ativa"
+            git push
+          fi
